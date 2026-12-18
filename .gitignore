@@ -11,3 +11,9 @@ sales_project/logs/
 airflow_home/logs/
 airflow_home/*.db
 airflow_home/*.cfg
+
+logs/
+airflow_home/logs/
+airflow_home/*.db
+airflow_home/*.cfg
+airflow_home/airflow.db*
