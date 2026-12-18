@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.m4a
+sales_project/target/
+sales_project/dbt_packages/
+sales_project/logs/
+*.duckdb
+*.duckdb.wal
+airflow_home/logs/
+airflow_home/*.db
+airflow_home/*.cfg
